@@ -1,0 +1,10 @@
+C:\Users\Lenovo\Desktop\ProjectManagement2\ProjectManagement2\bin\Debug\ProjectManagement2.exe.config
+C:\Users\Lenovo\Desktop\ProjectManagement2\ProjectManagement2\obj\Debug\ProjectManagement2.csprojResolveAssemblyReference.cache
+C:\Users\Lenovo\Desktop\ProjectManagement2\ProjectManagement2\obj\Debug\ProjectManagement2.Properties.Resources.resources
+C:\Users\Lenovo\Desktop\ProjectManagement2\ProjectManagement2\obj\Debug\ProjectManagement2.csproj.GenerateResource.Cache
+C:\Users\Lenovo\Desktop\ProjectManagement2\ProjectManagement2\bin\Debug\ProjectManagement2.exe
+C:\Users\Lenovo\Desktop\ProjectManagement2\ProjectManagement2\bin\Debug\ProjectManagement2.pdb
+C:\Users\Lenovo\Desktop\ProjectManagement2\ProjectManagement2\bin\Debug\MaterialSkin.dll
+C:\Users\Lenovo\Desktop\ProjectManagement2\ProjectManagement2\obj\Debug\ProjectManagement2.exe
+C:\Users\Lenovo\Desktop\ProjectManagement2\ProjectManagement2\obj\Debug\ProjectManagement2.pdb
+C:\Users\Lenovo\Desktop\ProjectManagement2\ProjectManagement2\obj\Debug\ProjectManagement2.Form1.resources
